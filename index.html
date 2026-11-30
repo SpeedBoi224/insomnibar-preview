@@ -1,0 +1,634 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Insomnibar · Coffee &amp; Tea Lounge in San Jose</title>
+<meta name="description" content="Phin-drip Vietnamese coffee, house-made banana milk and ube, boba and good food. A late-night coffee and tea lounge on Silver Creek Valley Rd, San Jose. Order online for pickup or delivery.">
+<meta name="theme-color" content="#0f0f0f">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f0f0f'/%3E%3Cpath d='M20 50V26a12 12 0 0 1 24 0v24' fill='none' stroke='%23f3f1ec' stroke-width='4'/%3E%3C/svg%3E">
+<meta property="og:title" content="Insomnibar · Coffee &amp; Tea Lounge">
+<meta property="og:description" content="Phin-drip Vietnamese coffee, house-made milks, boba and good food. Open late in San Jose.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://speedboi224.github.io/insomnibar-preview/">
+<meta property="og:image" content="https://speedboi224.github.io/insomnibar-preview/assets/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Be+Vietnam+Pro:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+/* Layout: their own brand, black, white marble and gold. Real photos at their natural size:
+   split hero, a product grid on black tiles, a typeset menu, a catering mosaic, a dark close. */
+:root{
+  --paper:#f6f6f4;
+  --paper-2:#ecebe7;
+  --ink:#141414;
+  --ink-soft:#474644;
+  --muted:#6a6965;
+  --line:#dad9d4;
+  --black:#0f0f0f;
+  --black-2:#090909;
+  --on-black:#f3f1ec;
+  --on-black-soft:#bab7af;
+  --on-black-line:rgba(243,241,236,.15);
+  --gold:#c6a46a;
+  --gold-ink:#7d6134;
+  --serif:"Instrument Serif",Georgia,"Times New Roman",serif;
+  --sans:"Be Vietnam Pro",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --sign:"Barlow Condensed","Arial Narrow","Roboto Condensed",sans-serif;
+  --gutter:max(20px,env(safe-area-inset-left,0px));
+  --gutter-r:max(20px,env(safe-area-inset-right,0px));
+  --wrap:1240px;
+  --ease:cubic-bezier(.2,.7,.2,1);
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{overflow-x:hidden;overflow-x:clip;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;overflow-x:hidden;overflow-x:clip;background:var(--paper);color:var(--ink);font:400 17px/1.65 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3,p,ul,ol,dl,dd,figure,blockquote{margin:0;padding:0}
+ul,ol{list-style:none}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.01em;line-height:1.02;text-wrap:balance}
+em{font-style:italic}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:2px}
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--ink);color:var(--paper);padding:10px 16px;text-decoration:none;font-weight:500}
+.skip:focus{top:12px}
+main:focus{outline:none}
+.wrap{max-width:var(--wrap);margin:0 auto;padding-left:var(--gutter);padding-right:var(--gutter-r)}
+section{padding-block:clamp(80px,10vw,136px)}
+.eyebrow{font:600 14px/1 var(--sign);letter-spacing:.2em;text-transform:uppercase;color:var(--gold-ink)}
+.dark .eyebrow{color:var(--gold)}
+.lede{font-size:clamp(17px,1.35vw,19px);line-height:1.65;color:var(--ink-soft);max-width:52ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 28px;border:1px solid transparent;border-radius:2px;font:600 15px/1 var(--sign);letter-spacing:.16em;text-transform:uppercase;text-decoration:none;cursor:pointer;white-space:nowrap;transition:background-color .25s var(--ease),color .25s var(--ease),border-color .25s var(--ease)}
+.btn-primary{background:var(--ink);color:var(--on-black)}
+.btn-primary:hover{background:#2c2b29}
+.btn-line{border-color:var(--ink);color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--on-black)}
+.dark .btn-primary{background:var(--on-black);color:var(--ink)}
+.dark .btn-primary:hover{background:#fff}
+.btn-light{border-color:rgba(243,241,236,.6);color:var(--on-black)}
+.btn-light:hover{background:var(--on-black);color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.price{font:500 16px/1 var(--sans);font-variant-numeric:tabular-nums;color:var(--ink);white-space:nowrap}
+.price small{font-size:12px;color:var(--muted);letter-spacing:.04em;margin-right:4px;font-weight:400}
+.photo{overflow:hidden;border-radius:2px;background:var(--black)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.dark{background:var(--black);color:var(--on-black)}
+
+/* ---------- header ---------- */
+.site-header{position:fixed;inset:0 0 auto 0;z-index:50;padding-top:env(safe-area-inset-top,0px);background:rgba(246,246,244,.96);border-bottom:1px solid var(--line);color:var(--ink);transition:background-color .3s var(--ease),border-color .3s var(--ease),color .3s var(--ease)}
+.site-header.over{background:transparent;border-bottom-color:transparent;color:var(--on-black)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:24px;height:76px}
+.wordmark{display:inline-flex;flex-direction:column;align-items:flex-start;gap:3px;text-decoration:none;line-height:1}
+.wm-name{font:600 25px/1 var(--sign);letter-spacing:.07em}
+.wm-sub{font:500 9.5px/1 var(--sign);letter-spacing:.27em;text-transform:uppercase;opacity:.85}
+.nav-links{display:flex;gap:clamp(20px,2.6vw,36px);font:500 16px/1 var(--sign);letter-spacing:.12em;text-transform:uppercase}
+.nav-links a{text-decoration:none;opacity:.82;transition:opacity .2s var(--ease)}
+.nav-links a:hover{opacity:1}
+.bar-right{display:flex;align-items:center;gap:12px}
+.site-header .btn{min-height:42px;padding:0 20px;font-size:14px}
+.site-header.over .btn-primary{background:var(--on-black);color:var(--ink)}
+.site-header.over .btn-primary:hover{background:#fff}
+.menu-toggle{display:none;align-items:center;justify-content:center;width:44px;height:44px;margin-right:-10px;background:none;border:0;color:inherit;cursor:pointer}
+.menu-toggle span{display:block;width:20px;height:1.5px;background:currentColor;box-shadow:0 6px 0 currentColor,0 -6px 0 currentColor}
+.mobile-nav{display:none}
+
+/* ---------- hero ---------- */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:clamp(640px,94vh,920px);padding:0}
+.hero-text{display:flex;flex-direction:column;justify-content:center;gap:26px;padding:140px 56px 64px max(var(--gutter),calc((100vw - var(--wrap))/2 + 20px))}
+.hero h1{font-size:clamp(50px,5.6vw,92px)}
+.hero h1 em{color:var(--gold)}
+.hero .sub{font-size:clamp(17px,1.35vw,19px);line-height:1.6;color:var(--on-black-soft);max-width:40ch;text-wrap:pretty}
+.hero-facts{display:grid;gap:0;margin-top:14px;border-top:1px solid var(--on-black-line);max-width:480px}
+.hero-facts li{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--on-black-line);font-size:14.5px;color:var(--on-black-soft)}
+.hero-facts strong{color:var(--on-black);font-weight:500}
+.hero-photo{position:relative;min-height:100%;margin:0}
+.hero-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--black) 0%,rgba(15,15,15,0) 14%),linear-gradient(180deg,rgba(15,15,15,.55) 0%,rgba(15,15,15,0) 18%);pointer-events:none}
+.hero-photo figcaption{position:absolute;right:20px;bottom:16px;z-index:1;font-size:12.5px;color:rgba(243,241,236,.75)}
+
+/* ---------- signature drinks ---------- */
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 64px;align-items:end;margin-bottom:clamp(40px,5vw,64px)}
+.head h2{font-size:clamp(40px,4.6vw,68px);margin-top:18px}
+.drinks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px 28px}
+.drink figure{aspect-ratio:4/5}
+.drink img{transition:transform 1s var(--ease)}
+.drink:hover img{transform:scale(1.03)}
+.drink-meta{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-top:18px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.drink h3{font:400 27px/1.1 var(--serif)}
+.drink p{margin-top:10px;font-size:15.5px;color:var(--ink-soft);max-width:40ch}
+.also{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:clamp(56px,6vw,80px);padding-top:28px;border-top:1px solid var(--ink)}
+.also .eyebrow{grid-column:1/-1}
+.also-item .line{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.also-item h3{font:500 17px/1.3 var(--sans)}
+.also-item p{font-size:15px;color:var(--muted);margin-top:6px}
+
+/* ---------- menu ---------- */
+.menu-sec{background:var(--paper-2)}
+.menu-cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:40px 36px}
+.menu-col h3{font:600 15px/1 var(--sign);letter-spacing:.18em;text-transform:uppercase;color:var(--ink);padding-bottom:14px;border-bottom:1px solid var(--ink);margin-bottom:6px}
+.menu-col li{padding:14px 0;border-bottom:1px solid var(--line)}
+.menu-col .line{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.menu-col .name{font:500 16px/1.35 var(--sans)}
+.menu-col .desc{font-size:14px;line-height:1.5;color:var(--muted);margin-top:4px}
+.v{display:inline-block;margin-left:8px;font:600 11px/1 var(--sign);letter-spacing:.14em;text-transform:uppercase;color:var(--gold-ink);text-decoration:none;vertical-align:1px}
+.nw{white-space:nowrap}
+.kitchen{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(32px,4vw,56px);margin-top:clamp(64px,8vw,100px);align-items:start}
+.kitchen-photo figure{aspect-ratio:3/4}
+.kitchen-photo figcaption{margin-top:12px;font-size:13.5px;color:var(--muted)}
+.kitchen h2{font-size:clamp(32px,3.2vw,46px);margin-bottom:28px}
+.kitchen .menu-cols{grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 28px}
+.menu-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px;margin-top:48px;padding-top:28px;border-top:1px solid var(--line)}
+.menu-foot p{font-size:14.5px;color:var(--muted);max-width:60ch}
+
+/* ---------- story ---------- */
+.split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,96px);align-items:center}
+.split figure{aspect-ratio:4/5}
+.copy{display:grid;gap:22px;align-content:start}
+.copy h2{font-size:clamp(40px,4.4vw,64px)}
+.copy > p{color:var(--ink-soft);max-width:54ch}
+.dark .copy > p{color:var(--on-black-soft)}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:10px;border-top:1px solid var(--line)}
+.facts div{padding:18px 20px 18px 0;border-bottom:1px solid var(--line)}
+.facts dt{font:600 13px/1 var(--sign);letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.facts dd{font:400 23px/1.2 var(--serif)}
+
+/* ---------- stay ---------- */
+.stay .split{grid-template-columns:minmax(0,6fr) minmax(0,5fr)}
+.stay h2{font-size:clamp(46px,5vw,78px)}
+.stay h2 em{color:var(--gold)}
+.reviews{padding-block:clamp(72px,9vw,120px)}
+.reviews-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:16px;padding-bottom:24px;border-bottom:1px solid var(--ink);margin-bottom:40px}
+.rating{font-size:15px;color:var(--ink-soft)}
+.rating strong{font:400 34px/1 var(--serif);color:var(--ink);margin-right:8px;vertical-align:-3px}
+.quotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px}
+.quotes blockquote p{font:italic 400 clamp(22px,1.9vw,27px)/1.3 var(--serif);color:var(--ink)}
+.quotes footer{margin-top:18px;font:500 13px/1 var(--sign);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+
+/* ---------- catering ---------- */
+.catering{background:var(--paper-2)}
+.catering .split{grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:start}
+.price-list{border-top:1px solid var(--ink);margin-top:6px}
+.price-list li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 20px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--line)}
+.price-list .name{font:500 16.5px/1.35 var(--sans)}
+.price-list .desc{grid-column:1;font-size:14.5px;color:var(--muted)}
+.price-list .price{grid-row:1;grid-column:2}
+.note{font-size:14px;color:var(--muted)}
+.mosaic{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.mosaic .m1{grid-column:1/-1;aspect-ratio:5/4}
+.mosaic .m2,.mosaic .m3{aspect-ratio:1/1}
+.mosaic .m2 img{object-position:58% 50%}
+.mosaic .m3 img{object-position:50% 55%}
+
+/* ---------- gallery ---------- */
+.gallery-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px;margin-bottom:36px}
+.gallery-head h2{font-size:clamp(36px,3.6vw,52px);margin-top:16px}
+.gallery-head h2 a{text-decoration:none}
+.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.gallery a{display:block;aspect-ratio:1/1}
+.gallery img{transition:transform 1s var(--ease),opacity .3s var(--ease)}
+.gallery a:hover img{transform:scale(1.03)}
+
+/* ---------- visit ---------- */
+.visit .split{grid-template-columns:minmax(0,4fr) minmax(0,7fr);align-items:stretch}
+.visit .split figure{aspect-ratio:auto;min-height:100%}
+.visit h2{font-size:clamp(48px,5.4vw,84px)}
+.details{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--on-black-line)}
+.details div{padding:20px 20px 20px 0;border-bottom:1px solid var(--on-black-line)}
+.details dt{font:600 13px/1 var(--sign);letter-spacing:.18em;text-transform:uppercase;color:var(--on-black-soft);margin-bottom:10px}
+.details dd{font-size:16.5px;line-height:1.5}
+.details a{text-decoration:none;border-bottom:1px solid var(--on-black-line);transition:border-color .25s var(--ease)}
+.details a:hover{border-color:var(--on-black)}
+.faq{margin-top:clamp(56px,7vw,88px)}
+.faq h3{font:600 14px/1 var(--sign);letter-spacing:.2em;text-transform:uppercase;color:var(--gold);padding-bottom:18px;border-bottom:1px solid var(--on-black-line)}
+.faq dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:56px}
+.faq dl div{padding:22px 0;border-bottom:1px solid var(--on-black-line)}
+.faq dt{font:400 23px/1.25 var(--serif);margin-bottom:6px}
+.faq dd{font-size:15.5px;color:var(--on-black-soft)}
+
+footer.site{background:var(--black-2);color:var(--on-black-soft);font-size:14px;padding-block:36px calc(36px + env(safe-area-inset-bottom,0px))}
+footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 32px}
+footer.site .wordmark{color:var(--on-black)}
+footer.site ul{display:flex;flex-wrap:wrap;gap:24px;font:500 15px/1 var(--sign);letter-spacing:.14em;text-transform:uppercase}
+footer.site a{text-decoration:none;transition:color .2s var(--ease)}
+footer.site a:hover{color:var(--on-black)}
+footer.site .concept{flex-basis:100%;padding-top:16px;border-top:1px solid var(--on-black-line);font-size:12.5px;color:rgba(186,183,175,.75)}
+
+/* ---------- responsive ---------- */
+@media (max-width: 1080px){
+  .menu-cols{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .also{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .kitchen{grid-template-columns:1fr}
+  .kitchen-photo{max-width:520px}
+  .kitchen-photo figure{aspect-ratio:4/3}
+}
+@media (max-width: 900px){
+  .nav-links{display:none}
+  .menu-toggle{display:inline-flex}
+  .mobile-nav{position:absolute;left:0;right:0;top:100%;background:var(--paper);color:var(--ink);border-bottom:1px solid var(--line);padding:8px var(--gutter-r) 20px var(--gutter)}
+  .mobile-nav.open{display:block}
+  .mobile-nav a{display:flex;align-items:center;min-height:48px;border-bottom:1px solid var(--line);text-decoration:none;font:500 17px/1 var(--sign);letter-spacing:.14em;text-transform:uppercase}
+  .hero{grid-template-columns:1fr;min-height:0}
+  .hero-photo{order:-1;height:min(64svh,620px);min-height:0}
+  .hero-photo::after{background:linear-gradient(0deg,var(--black) 0%,rgba(15,15,15,0) 26%),linear-gradient(180deg,rgba(15,15,15,.6) 0%,rgba(15,15,15,0) 22%)}
+  .hero-text{padding:8px var(--gutter-r) 56px var(--gutter);margin-top:-24px;position:relative}
+  .head,.split,.stay .split,.catering .split,.visit .split{grid-template-columns:1fr}
+  .head{align-items:start}
+  .drinks{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 16px}
+  .kitchen .menu-cols{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .quotes{grid-template-columns:1fr;gap:36px}
+  .stay .split figure{order:-1}
+  .visit .split figure{aspect-ratio:4/5;max-width:520px}
+  .gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .faq dl{grid-template-columns:1fr}
+}
+@media (max-width: 640px){
+  body{font-size:16px}
+  .bar{height:66px}
+  .wm-name{font-size:21px}
+  .wm-sub{font-size:8.5px;letter-spacing:.22em}
+  .site-header .btn{padding:0 14px;font-size:13px;letter-spacing:.12em}
+  .hero-photo{height:min(58svh,520px)}
+  .drink h3{font-size:22px}
+  .drink p{font-size:14.5px}
+  .drink-meta{flex-direction:column;align-items:flex-start;gap:6px}
+  .menu-cols,.kitchen .menu-cols,.also,.facts,.details{grid-template-columns:1fr}
+  .btn{width:100%}
+  .site-header .btn{width:auto}
+  .row{flex-direction:column}
+  .mosaic{gap:10px}
+  .gallery{gap:8px}
+}
+@media (pointer: coarse){
+  .nav-links a,footer.site a{display:inline-flex;align-items:center;min-height:44px}
+}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header" id="header">
+  <div class="wrap bar">
+    <a class="wordmark" href="#top" aria-label="Insomnibar, coffee and tea lounge, back to top"><span class="wm-name">INSOMNIBAR</span><span class="wm-sub">Coffee &amp; Tea Lounge</span></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#drinks">Drinks</a>
+      <a href="#menu">Menu</a>
+      <a href="#story">Story</a>
+      <a href="#catering">Catering</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <div class="bar-right">
+      <a class="btn btn-primary" href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25" target="_blank" rel="noopener">Order online</a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileNav" aria-label="Open menu"><span></span></button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Main">
+    <a href="#drinks">Drinks</a>
+    <a href="#menu">Menu</a>
+    <a href="#story">Story</a>
+    <a href="#catering">Catering</a>
+    <a href="#visit">Visit</a>
+  </nav>
+</header>
+
+<main id="main" tabindex="-1">
+
+<section class="hero dark" id="top" aria-labelledby="hero-h">
+  <div class="hero-text">
+    <p class="eyebrow">Coffee &amp; tea lounge · San Jose</p>
+    <h1 id="hero-h">Vietnamese coffee, <em>made slow.</em></h1>
+    <p class="sub">Phin-drip coffee, house-made banana milk and ube, boba and good food. Open late every day on Silver Creek Valley Road.</p>
+    <div class="row">
+      <a class="btn btn-primary" href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25" target="_blank" rel="noopener">Order for pickup</a>
+      <a class="btn btn-light" href="#menu">See the menu</a>
+    </div>
+    <ul class="hero-facts">
+      <li><span><strong>4.6</strong> on Google</span><span>102 reviews</span></li>
+      <li><span><strong>Open late</strong></span><span>Every day</span></li>
+      <li><span><strong>5978 Silver Creek Valley&nbsp;Rd&nbsp;#25</strong></span><span>San Jose</span></li>
+    </ul>
+  </div>
+  <figure class="hero-photo">
+    <img src="assets/interior.webp" alt="Inside Insomnibar: a black tufted banquette, marble tables, gold chandeliers and an art deco gold screen" width="768" height="1020" fetchpriority="high">
+  </figure>
+</section>
+
+<section id="drinks" aria-labelledby="drinks-h">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="eyebrow">Signature drinks</p>
+        <h2 id="drinks-h">The drinks people come back for</h2>
+      </div>
+      <p class="lede">Every coffee starts in a phin, the small Vietnamese drip filter that brews a few drops at a time. The banana milk, ube paste, caramel and cookie butter are made in-house.</p>
+    </div>
+    <div class="drinks">
+      <article class="drink">
+        <figure class="photo"><img src="assets/p-taro-series.jpg" alt="Coffee over house-made ube paste with a lavender ube cold foam on top" width="560" height="700" loading="lazy"></figure>
+        <div class="drink-meta"><h3>Taro Series</h3><span class="price"><small>from</small>$8.25</span></div>
+        <p>Phin-drip coffee with house-made ube paste and ube cold foam.</p>
+      </article>
+      <article class="drink">
+        <figure class="photo"><img src="assets/p-taro-latte.jpg" alt="Taro milk latte swirled with purple ube paste over ice" width="560" height="700" loading="lazy"></figure>
+        <div class="drink-meta"><h3>Taro Milk Latte</h3><span class="price">$7.95</span></div>
+        <p>Taro milk swirled with real house-made ube paste. Caffeine-free.</p>
+      </article>
+      <article class="drink">
+        <figure class="photo"><img src="assets/p-biscoff.jpg" alt="Biscoff drink topped with cream foam and cookie crumble" width="560" height="700" loading="lazy"></figure>
+        <div class="drink-meta"><h3>Biscoff Series</h3><span class="price"><small>from</small>$8.00</span></div>
+        <p>House cookie butter and Biscoff cold foam over coffee, matcha or milk tea.</p>
+      </article>
+      <article class="drink">
+        <figure class="photo"><img src="assets/p-matcha.jpg" alt="Layered matcha drink with a seasonal orange sauce and cold foam" width="560" height="700" loading="lazy"></figure>
+        <div class="drink-meta"><h3>Seasonal Matcha</h3><span class="price"><small>from</small>$8.25</span></div>
+        <p>Ceremonial matcha layered with a house sauce and cold foam that change with the season.</p>
+      </article>
+      <article class="drink">
+        <figure class="photo"><img src="assets/p-milk-tea.jpg" alt="Creamy iced milk tea in an Insomnibar cup" width="560" height="700" loading="lazy"></figure>
+        <div class="drink-meta"><h3>Milk Tea</h3><span class="price"><small>from</small>$7.50</span></div>
+        <p>Black, jasmine and roasted oolong milk teas, with your choice of toppings.</p>
+      </article>
+      <article class="drink">
+        <figure class="photo"><img src="assets/p-refresher.jpg" alt="Bright orange fruit refresher over ice with a dried orange slice" width="560" height="700" loading="lazy"></figure>
+        <div class="drink-meta"><h3>Refreshers</h3><span class="price"><small>from</small>$7.50</span></div>
+        <p>Lychee limeade, mango peach and salted plum soda, with jellies and fruit.</p>
+      </article>
+    </div>
+    <div class="also">
+      <p class="eyebrow">Also loved</p>
+      <div class="also-item"><div class="line"><h3>Banana Coffee</h3><span class="price">$8.25</span></div><p>Phin-drip coffee, house banana milk, banana cream.</p></div>
+      <div class="also-item"><div class="line"><h3>Dirty Taro</h3><span class="price">$8.20</span></div><p>Taro milk latte with a shot of phin-drip coffee.</p></div>
+      <div class="also-item"><div class="line"><h3>Salted Viet Coffee</h3><span class="price">$8.25</span></div><p>Creamy Viet coffee under a sea salt cold foam.</p></div>
+      <div class="also-item"><div class="line"><h3>Insomnia Latte</h3><span class="price">$8.20</span></div><p>Matcha and phin-drip coffee in one glass.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="menu-sec" id="menu" aria-labelledby="menu-h">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="eyebrow">Menu</p>
+        <h2 id="menu-h">From the bar</h2>
+      </div>
+      <p class="lede">A selection from the current menu. Prices shown are starting prices. Choose your size, milk and toppings when you order.</p>
+    </div>
+    <div class="menu-cols">
+      <div class="menu-col">
+        <h3>Phin drip coffee</h3>
+        <ul>
+          <li><div class="line"><span class="name">The Viet Classic</span><span class="price">7.95</span></div><p class="desc">Phin-drip coffee, whole milk, condensed milk.</p></li>
+          <li><div class="line"><span class="name">Salted Viet Coffee</span><span class="price">8.25</span></div><p class="desc">Creamy Viet coffee, sea salt cold foam.</p></li>
+          <li><div class="line"><span class="name">Banana Coffee</span><span class="price">8.25</span></div><p class="desc">House banana milk, banana cream.</p></li>
+          <li><div class="line"><span class="name">Honeycomb Phin Latte</span><span class="price">8.25</span></div><p class="desc">Honeycomb brittle, salted cream foam.</p></li>
+          <li><div class="line"><span class="name">Saigon Biscoff Drip</span><span class="price">8.25</span></div><p class="desc">House cookie butter, Biscoff cold foam.</p></li>
+          <li><div class="line"><span class="name"><span class="nw">Vietmericano<abbr class="v" title="Vegan">Vegan</abbr></span></span><span class="price">6.00</span></div><p class="desc">Our take on the Americano.</p></li>
+        </ul>
+      </div>
+      <div class="menu-col">
+        <h3>Matcha</h3>
+        <ul>
+          <li><div class="line"><span class="name">Matcha <span class="nw">Latte<abbr class="v" title="Vegan with plant milk">Vegan</abbr></span></span><span class="price">7.75</span></div><p class="desc">Ceremonial matcha, choice of milk.</p></li>
+          <li><div class="line"><span class="name">Banana Matcha Latte</span><span class="price">8.25</span></div><p class="desc">House banana milk, banana cream.</p></li>
+          <li><div class="line"><span class="name">Insomnia <span class="nw">Latte<abbr class="v" title="Vegan with plant milk">Vegan</abbr></span></span><span class="price">8.20</span></div><p class="desc">Matcha and phin-drip coffee.</p></li>
+          <li><div class="line"><span class="name">Earl Grey <span class="nw">Matcha<abbr class="v" title="Vegan with plant milk">Vegan</abbr></span></span><span class="price">7.95</span></div><p class="desc">House Earl Grey syrup, lightly sweet.</p></li>
+          <li><div class="line"><span class="name">Strawberry Cloud Matcha</span><span class="price">8.25</span></div><p class="desc">Strawberry jam, strawberry cold foam.</p></li>
+        </ul>
+      </div>
+      <div class="menu-col">
+        <h3>Milk tea</h3>
+        <ul>
+          <li><div class="line"><span class="name">Phu Quoc Caramel Milk Tea</span><span class="price">8.00</span></div><p class="desc">House caramel, salt cold foam.</p></li>
+          <li><div class="line"><span class="name">Taro Milk Latte</span><span class="price">7.95</span></div><p class="desc">Taro milk, house ube paste.</p></li>
+          <li><div class="line"><span class="name">Dirty Taro</span><span class="price">8.20</span></div><p class="desc">Taro milk latte, phin-drip coffee.</p></li>
+          <li><div class="line"><span class="name">Milo Hokkaido</span><span class="price">8.25</span></div><p class="desc">Chocolate malt, egg pudding, salted cream.</p></li>
+          <li><div class="line"><span class="name">Pandan Honeydew</span><span class="price">7.50</span></div><p class="desc">Honeydew milk tea, pandan jelly.</p></li>
+          <li><div class="line"><span class="name">Jasmine Milk Tea</span><span class="price">7.50</span></div><p class="desc">Jasmine green tea, creamy finish.</p></li>
+        </ul>
+      </div>
+      <div class="menu-col">
+        <h3>Refreshers</h3>
+        <ul>
+          <li><div class="line"><span class="name">Lychee <span class="nw">Limeade<abbr class="v" title="Vegan">Vegan</abbr></span></span><span class="price">7.50</span></div><p class="desc">Lychee jelly and lychee bits.</p></li>
+          <li><div class="line"><span class="name">Mango Peach <span class="nw">Tea<abbr class="v" title="Vegan">Vegan</abbr></span></span><span class="price">7.50</span></div><p class="desc">Mango jelly and peach bits.</p></li>
+          <li><div class="line"><span class="name">Salted Plum <span class="nw">Soda<abbr class="v" title="Vegan">Vegan</abbr></span></span><span class="price">7.75</span></div><p class="desc">Xí muội soda, house tea jelly.</p></li>
+          <li><div class="line"><span class="name">Peachy <span class="nw">Mango<abbr class="v" title="Vegan">Vegan</abbr></span></span><span class="price">7.50</span></div><p class="desc">Caffeine-free, mango jelly.</p></li>
+          <li><div class="line"><span class="name">Dark Velvet Hot <span class="nw">Chocolate<abbr class="v" title="Vegan">Vegan</abbr></span></span><span class="price">10.95</span></div><p class="desc">Valrhona dark chocolate, oat milk.</p></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="kitchen">
+      <div class="kitchen-photo">
+        <figure class="photo"><img src="assets/spread.webp" alt="A table of Insomnibar drinks with garlic fries, a honey garlic bagel and shrimp eggrolls with green sauce" width="765" height="1020" loading="lazy"></figure>
+        <p class="note" style="margin-top:12px">Fries, honey garlic bagel and shrimp eggrolls, with a round of drinks.</p>
+      </div>
+      <div>
+        <h2>From the kitchen</h2>
+        <div class="menu-cols">
+          <div class="menu-col">
+            <h3>Rolls and bites</h3>
+            <ul>
+              <li><div class="line"><span class="name">Shrimp Egg Roll</span><span class="price">10.95</span></div><p class="desc">A whole shrimp in every roll.</p></li>
+              <li><div class="line"><span class="name">Egg Rolls</span><span class="price">9.95</span></div><p class="desc">Pork and shrimp, cilantro jalapeño sauce.</p></li>
+              <li><div class="line"><span class="name">Vegetarian Egg Roll</span><span class="price">8.95</span></div><p class="desc">Tofu, wood-ear mushroom, sweet potato.</p></li>
+              <li><div class="line"><span class="name">Garlic Parmesan Wings</span><span class="price">12.95</span></div><p class="desc">House garlic butter, parmesan, parsley.</p></li>
+              <li><div class="line"><span class="name">Garlic Butter Fries</span><span class="price">7.45</span></div><p class="desc">Tossed in house garlic butter.</p></li>
+            </ul>
+          </div>
+          <div class="menu-col">
+            <h3>Sandwiches and bagels</h3>
+            <ul>
+              <li><div class="line"><span class="name">Japanese Egg Sando</span><span class="price">11.49</span></div><p class="desc">House egg salad and ham on brioche.</p></li>
+              <li><div class="line"><span class="name">Signature BLT</span><span class="price">14.95</span></div><p class="desc">Thick-cut bacon, vegan ranch, sourdough.</p></li>
+              <li><div class="line"><span class="name">Avocado Toast</span><span class="price">13.95</span></div><p class="desc">Egg, purple cabbage, house chili crunch.</p></li>
+              <li><div class="line"><span class="name">Breakfast Bagel</span><span class="price">12.99</span></div><p class="desc">Scrambled eggs, bacon, cheddar.</p></li>
+              <li><div class="line"><span class="name">Honey Garlic Bagel</span><span class="price">7.45</span></div><p class="desc">Garlic butter, whipped cream cheese.</p></li>
+            </ul>
+          </div>
+          <div class="menu-col">
+            <h3>Sweets</h3>
+            <ul>
+              <li><div class="line"><span class="name">Pressed Croissant</span><span class="price">7.95</span></div><p class="desc">Waffle-pressed, with your choice of cream.</p></li>
+              <li><div class="line"><span class="name">Coconut Silk Tofu</span><span class="price">5.95</span></div><p class="desc">Silken tofu, boba, house coconut sauce.</p></li>
+              <li><div class="line"><span class="name">Rice Crispy</span><span class="price">5.95</span></div><p class="desc">Seasonal flavor.</p></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-foot">
+      <p><span class="v" style="margin-left:0">Vegan</span>&nbsp; Vegan, or vegan when made with plant-based milk. Every house sauce is vegan. Seasonal drinks change through the year.</p>
+      <a class="btn btn-line" href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25" target="_blank" rel="noopener">Full menu and ordering</a>
+    </div>
+  </div>
+</section>
+
+<section id="story" aria-labelledby="story-h">
+  <div class="wrap split">
+    <figure class="photo"><img src="assets/viet-coffee.webp" alt="An iced Vietnamese coffee in an Insomnibar cup with a metal straw" width="765" height="1020" loading="lazy"></figure>
+    <div class="copy">
+      <p class="eyebrow">Our story</p>
+      <h2 id="story-h">Slow coffee and family recipes</h2>
+      <p>Insomnibar opened in 2022 as a woman-owned coffee and tea lounge in San Jose. Every coffee is brewed in a phin, a small metal filter that drips through the grounds a few drops at a time. It takes a few minutes, and it gives the coffee its bold, smooth taste.</p>
+      <p>The banana milk, ube paste, Phu Quoc caramel and cookie butter are all made in-house. In the kitchen, Má 5’s eggrolls are on the menu because they taste like the ones the aunties make at home. Packed full, made with love, minus the gossip.</p>
+      <dl class="facts">
+        <div><dt>Opened</dt><dd>2022</dd></div>
+        <div><dt>Ownership</dt><dd>Woman-owned</dd></div>
+        <div><dt>Coffee</dt><dd>Brewed in a phin</dd></div>
+        <div><dt>Made in-house</dt><dd>Milks, sauces, ube</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="stay dark" id="stay" aria-labelledby="stay-h">
+  <div class="wrap split">
+    <div class="copy">
+      <p class="eyebrow">Open late</p>
+      <h2 id="stay-h">Can’t sleep? <em>Come over.</em></h2>
+      <p>Tufted banquettes, marble tables and gold chandeliers, with wifi and drinks to keep you going. Come to study, catch up with friends, or sit with something good until close.</p>
+      <div class="row"><a class="btn btn-primary" href="#visit">Plan your visit</a></div>
+    </div>
+    <figure class="photo"><img src="assets/matcha-lounge.webp" alt="A matcha drink swirled with fruit, held up inside the lounge with gold decor behind it" width="765" height="1020" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="reviews" aria-labelledby="reviews-h">
+  <div class="wrap">
+    <div class="reviews-head">
+      <p class="eyebrow" id="reviews-h">What guests say</p>
+      <p class="rating"><strong>4.6</strong>average from 102 Google reviews</p>
+    </div>
+    <div class="quotes">
+      <blockquote><p>“Great vibe, super friendly, attentive staff, and an absolutely delicious menu.”</p><footer>Google review</footer></blockquote>
+      <blockquote><p>“Tried this place last weekend for the banana Matcha latte so yummy good flavor!”</p><footer>Google review</footer></blockquote>
+      <blockquote><p>“Staff makes you feel like family. Drinks and food are comfort.”</p><footer>Guest post on Instagram</footer></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="catering" id="catering" aria-labelledby="catering-h">
+  <div class="wrap split">
+    <div class="copy">
+      <p class="eyebrow">Parties and catering</p>
+      <h2 id="catering-h">Bring Insomnibar to your event</h2>
+      <p>InsomniKits, liter bottles and party trays for birthdays, showers and office days. Every kit is made to order and comes with cups, lids and straws.</p>
+      <ul class="price-list">
+        <li><span class="name">Basic InsomniKit</span><span class="price">$49.25</span><span class="desc">Drinks and toppings for 8</span></li>
+        <li><span class="name">Deluxe InsomniKit</span><span class="price">$55.25</span><span class="desc">The deluxe set for 8</span></li>
+        <li><span class="name">1L bottles</span><span class="price"><small>from</small>$19.95</span><span class="desc">Viet Classic, milk tea or refresher. About four 16 oz cups each.</span></li>
+        <li><span class="name">Party trays</span><span class="price"><small>from</small>$59.95</span><span class="desc">30 eggrolls, or garlic parmesan wings</span></li>
+      </ul>
+      <p class="note">Kits take about 20 minutes. Keep refrigerated and enjoy within 3 days. For larger events, call <a href="tel:+14084402284">(408) 440-2284</a>.</p>
+      <div class="row"><a class="btn btn-primary" href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25" target="_blank" rel="noopener">Order a kit</a></div>
+    </div>
+    <div class="mosaic">
+      <figure class="photo m1"><img src="assets/catering-flowers.webp" alt="Five Insomnibar drinks in purple, peach and taro colors lined up on an event table with flowers" width="1275" height="1020" loading="lazy"></figure>
+      <figure class="photo m2"><img src="assets/catering-boba.webp" alt="Two boba milk teas and Insomnibar cards on an event table with white roses" width="1360" height="766" loading="lazy"></figure>
+      <figure class="photo m3"><img src="assets/bottle.jpg" alt="A one-liter bottle of Insomnibar iced coffee" width="680" height="1020" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="ig-h">
+  <div class="wrap">
+    <div class="gallery-head">
+      <div>
+        <p class="eyebrow">On Instagram</p>
+        <h2 id="ig-h"><a href="https://www.instagram.com/insomnibar/" target="_blank" rel="noopener">@insomnibar</a></h2>
+      </div>
+      <a class="btn btn-line" href="https://www.instagram.com/insomnibar/" target="_blank" rel="noopener">Follow along</a>
+    </div>
+    <div class="gallery">
+      <a class="photo" href="https://www.instagram.com/insomnibar/" target="_blank" rel="noopener"><img src="assets/rose-tea.webp" alt="Peach tea with rose petals in front of pink flowers" width="1275" height="1020" loading="lazy"></a>
+      <a class="photo" href="https://www.instagram.com/insomnibar/" target="_blank" rel="noopener"><img src="assets/pergola.webp" alt="Four colorful Insomnibar drinks on a rust table runner under a pergola" width="574" height="1020" loading="lazy"></a>
+      <a class="photo" href="https://www.instagram.com/insomnibar/" target="_blank" rel="noopener"><img style="object-position:66% 50%" src="assets/catering-table.webp" alt="An Insomnibar drink on a catering table with fruit, orchids and finger sandwiches" width="1360" height="765" loading="lazy"></a>
+      <a class="photo" href="https://www.instagram.com/insomnibar/" target="_blank" rel="noopener"><img src="assets/two-drinks.webp" alt="A chocolate cream drink and a mango peach tea on a marble table" width="1360" height="1020" loading="lazy"></a>
+    </div>
+  </div>
+</section>
+
+<section class="visit dark" id="visit" aria-labelledby="visit-h">
+  <div class="wrap">
+    <div class="split">
+      <figure class="photo"><img src="assets/storefront.webp" alt="The Insomnibar storefront with its Coffee and Tea Lounge sign" width="838" height="1020" loading="lazy"></figure>
+      <div class="copy">
+        <p class="eyebrow">Visit</p>
+        <h2 id="visit-h">Come by tonight.</h2>
+        <p>Find us on Silver Creek Valley Road in San Jose, open late every day. Order ahead and your drink will be ready when you arrive.</p>
+        <dl class="details">
+          <div><dt>Address</dt><dd>5978 Silver Creek Valley Rd #25<br>San Jose, CA 95138</dd></div>
+          <div><dt>Hours</dt><dd>Open late, every day.<br><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25" target="_blank" rel="noopener">See today’s hours</a></dd></div>
+          <div><dt>Phone</dt><dd><a href="tel:+14084402284">(408) 440-2284</a></dd></div>
+          <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/insomnibar/" target="_blank" rel="noopener">@insomnibar</a></dd></div>
+        </dl>
+        <div class="row">
+          <a class="btn btn-primary" href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25" target="_blank" rel="noopener">Order online</a>
+          <a class="btn btn-light" href="https://www.google.com/maps/dir/?api=1&amp;destination=Insomnibar%2C%205978%20Silver%20Creek%20Valley%20Rd%20%2325%2C%20San%20Jose%2C%20CA%2095138" target="_blank" rel="noopener">Get directions</a>
+        </div>
+      </div>
+    </div>
+    <div class="faq">
+      <h3>Good to know</h3>
+      <dl>
+        <div><dt>Can I get less ice?</dt><dd>Yes. Ask for light ice at the counter or add it to your order notes.</dd></div>
+        <div><dt>Is there a bigger size?</dt><dd>Try a 1L bottle. It pours about four 16 oz cups.</dd></div>
+        <div><dt>Do you have vegan options?</dt><dd>Most drinks can be made with plant-based milk, and every house sauce is vegan.</dd></div>
+        <div><dt>Anything for kids?</dt><dd>The Mini Me menu has caffeine-free drinks like Banana Potion, Taro Moonlight and Moonmilk.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span class="wordmark"><span class="wm-name">INSOMNIBAR</span><span class="wm-sub">Coffee &amp; Tea Lounge</span></span>
+    <ul>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#catering">Catering</a></li>
+      <li><a href="#visit">Visit</a></li>
+      <li><a href="https://www.instagram.com/insomnibar/" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25" target="_blank" rel="noopener">Order online</a></li>
+    </ul>
+    <p>Woman-owned in San Jose since 2022</p>
+    <p class="concept">Concept website prepared for Insomnibar. Not the official site.</p>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const header = document.getElementById('header');
+  const hero = document.getElementById('top');
+  const toggle = document.getElementById('menuToggle');
+  const mobileNav = document.getElementById('mobileNav');
+  let over = null, ticking = false;
+  function update() {
+    ticking = false;
+    const isOver = window.scrollY < hero.offsetHeight - header.offsetHeight && !mobileNav.classList.contains('open');
+    if (isOver !== over) { over = isOver; header.classList.toggle('over', isOver); }
+  }
+  addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+  addEventListener('resize', update, { passive: true });
+  function setMenu(open) {
+    mobileNav.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', String(open));
+    toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    update();
+  }
+  toggle.addEventListener('click', () => setMenu(!mobileNav.classList.contains('open')));
+  mobileNav.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+  update();
+})();
+</script>
+</body>
+</html>
