@@ -109,8 +109,14 @@ main:focus{outline:none}
 .wall.flip .plate{order:-1}
 .wall-in > div{container-type:inline-size}
 .wall-name{font-size:clamp(56px,20cqi,168px);text-wrap:balance}
-.index{margin-top:clamp(28px,3vw,40px);max-width:640px;border-top:1.5px solid var(--on-black);columns:2;column-gap:36px}
-.index li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:13px 0 12px;border-bottom:1px solid var(--on-black-line);break-inside:avoid;font:500 16.5px/1.3 var(--body)}
+.index{margin-top:clamp(28px,3vw,40px);max-width:680px;border-top:1.5px solid var(--on-black);columns:2;column-gap:36px}
+.index li{border-bottom:1px solid var(--on-black-line);break-inside:avoid;font:500 16.5px/1.3 var(--body)}
+.index a,.list li a{display:flex;align-items:baseline;gap:12px;padding:13px 0 12px;text-decoration:none;color:inherit}
+.nm{flex:1;min-width:0}
+.go{width:16px;height:16px;flex:none;align-self:center;opacity:.8;transition:transform .3s var(--ease-out),opacity .3s var(--ease-out)}
+.index a:hover .go,.list li a:hover .go,.index a:focus-visible .go,.list li a:focus-visible .go{opacity:1;transform:translateX(3px)}
+.index a:hover .nm,.list li a:hover .nm{text-decoration:underline;text-underline-offset:.22em;text-decoration-thickness:1px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
 @container (max-width: 600px){.index{columns:1;max-width:440px}}
 .wall .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:clamp(28px,3vw,40px)}
 .plate{margin:0;justify-self:center;width:100%;max-width:440px;aspect-ratio:4/5}
@@ -128,7 +134,7 @@ main:focus{outline:none}
 .food-photo img{width:100%;height:100%;object-fit:cover}
 .food-lists{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 40px;margin-top:clamp(32px,4vw,52px)}
 .list h3{font:700 22px/1 var(--display);letter-spacing:.06em;text-transform:uppercase;padding-bottom:12px;border-bottom:1.5px solid var(--black)}
-.list li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:12px 0 11px;border-bottom:1px solid var(--line);font:500 16.5px/1.3 var(--body)}
+.list li{border-bottom:1px solid var(--line);font:500 16.5px/1.3 var(--body)}
 .list .p{color:var(--muted)}
 
 /* ---------- lounge ---------- */
@@ -161,7 +167,7 @@ main:focus{outline:none}
 /* ---------- catering ---------- */
 .cater-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,80px);align-items:start}
 .cater-copy .list{margin-top:clamp(28px,3vw,40px)}
-.cater-copy .list li span:first-child small{display:block;margin-top:3px;font-size:14px;font-weight:400;color:var(--muted)}
+.cater-copy .list .nm small{display:block;margin-top:3px;font-size:14px;font-weight:400;color:var(--muted)}
 .cater-copy .row{margin-top:28px}
 .mosaic{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .mosaic figure{border-radius:3px;overflow:hidden;background:var(--black)}
@@ -306,16 +312,13 @@ footer.site .concept{flex-basis:100%;padding-top:16px;border-top:1px solid var(-
     <div>
       <h2 class="wall-name display" id="taro-h">Taro<br>Series</h2>
       <ol class="index num">
-        <li><span>Viet Taro</span><span>8.25</span></li>
-        <li><span>Phin Taro</span><span>8.25</span></li>
-        <li><span>Taro Matcha</span><span>8.25</span></li>
-        <li><span>Taro Milk Latte</span><span>7.95</span></li>
-        <li><span>Dirty Taro</span><span>8.20</span></li>
-        <li><span>Taro Moonlight</span><span>6.95</span></li>
+        <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-viet-taro_a6b265a8-cebb-43e3-a0d8-c9d0b843ddf5" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Viet Taro</span><span>8.25</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-phin-taro_49552472-fa29-4a64-8318-8b45af045377" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Phin Taro</span><span>8.25</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-taro-matcha_5a0464ac-f21b-441b-b0f8-61d4228987a2" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Taro Matcha</span><span>8.25</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-taro-milk-latte_2351e717-133d-4d42-8fdf-8b2922cbc0d8" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Taro Milk Latte</span><span>7.95</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-dirty-taro_293599aa-fcc4-49e8-bec8-dcfea2ff7017" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Dirty Taro</span><span>8.20</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-taro-moonlight_0694d555-89c3-41c3-82e9-e41c229e2b67" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Taro Moonlight</span><span>6.95</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
       </ol>
-      <div class="row">
-        <a class="btn btn-solid" href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25" target="_blank" rel="noopener"><span>Order ahead</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      </div>
     </div>
     <figure class="plate"><img src="assets/p-taro-series.jpg" alt="Phin coffee over house-made ube paste with a lavender ube cold foam" width="560" height="700" fetchpriority="high"></figure>
   </div>
@@ -326,12 +329,12 @@ footer.site .concept{flex-basis:100%;padding-top:16px;border-top:1px solid var(-
     <div>
       <h2 class="wall-name display" id="phin-h">Phin<br>Coffee</h2>
       <ol class="index num">
-        <li><span>The Viet Classic</span><span>7.95</span></li>
-        <li><span>Salted Viet Coffee</span><span>8.25</span></li>
-        <li><span>Banana Coffee</span><span>8.25</span></li>
-        <li><span>Honeycomb Phin Latte</span><span>8.25</span></li>
-        <li><span>Phu Quoc Caramel Viet</span><span>8.25</span></li>
-        <li><span>Vietmericano</span><span>6.00</span></li>
+        <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-the-viet-classic_ddc1742c-c8c5-4f07-9977-8b2c9b9a5758" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>The Viet Classic</span><span>7.95</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-salted-viet-coffee_d1685ee0-8b23-4923-bcca-e7474c1f8aad" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Salted Viet Coffee</span><span>8.25</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-banana-coffee_87b72598-8c8c-4abd-812b-a10971e09609" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Banana Coffee</span><span>8.25</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-honeycomb-phin-latte_57a7bbc4-113c-4985-91c9-6f88e139beaa" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Honeycomb Phin Latte</span><span>8.25</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-phu-quoc-caramel-viet_19cad071-ec22-4547-aa1d-e324f540099f" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Phu Quoc Caramel Viet</span><span>8.25</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-vietmericano_75239a0d-8fd3-40a6-8cd6-7a40358d02e6" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Vietmericano</span><span>6.00</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
       </ol>
     </div>
     <figure class="plate"><img src="assets/bottle.jpg" alt="A one-liter bottle of Insomnibar Viet coffee" width="680" height="1020" loading="lazy"></figure>
@@ -343,12 +346,12 @@ footer.site .concept{flex-basis:100%;padding-top:16px;border-top:1px solid var(-
     <div>
       <h2 class="wall-name display" id="biscoff-h">Biscoff<br>Series</h2>
       <ol class="index num">
-        <li><span>Saigon Biscoff Drip</span><span>8.25</span></li>
-        <li><span>Hanoi Biscoff</span><span>8.25</span></li>
-        <li><span>Biscoff Matcha Latte</span><span>8.25</span></li>
-        <li><span>Biscoff Milk Tea</span><span>8.00</span></li>
-        <li><span>Baby Biscoff</span><span>7.25</span></li>
-        <li><span>Biscoff Bagel</span><span>4.50</span></li>
+        <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-saigon-biscoff-drip_39a54bb8-4405-4037-994e-19aa869b821b" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Saigon Biscoff Drip</span><span>8.25</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-hanoi-biscoff_f21e385e-5dff-4978-b6fc-cdfdb6ee4f85" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Hanoi Biscoff</span><span>8.25</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-biscoff-matcha-latte_d2f93a49-871c-4ede-8e64-f54021694adb" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Biscoff Matcha Latte</span><span>8.25</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-biscoff-milk-tea_02eebe61-2313-4ee9-93e1-33de5bc0bc89" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Biscoff Milk Tea</span><span>8.00</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-baby-biscoff_de69f4f9-9b8e-448c-bed1-18e0b4472f65" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Baby Biscoff</span><span>7.25</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-biscoff-bagel_97e62210-894d-4121-ac98-4ce12f12496f" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Biscoff Bagel</span><span>4.50</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
       </ol>
     </div>
     <figure class="plate"><img src="assets/p-biscoff.jpg" alt="A Biscoff drink topped with cream foam and cookie crumble" width="560" height="700" loading="lazy"></figure>
@@ -360,12 +363,12 @@ footer.site .concept{flex-basis:100%;padding-top:16px;border-top:1px solid var(-
     <div>
       <h2 class="wall-name display" id="matcha-h">Matcha</h2>
       <ol class="index num">
-        <li><span>Matcha Latte</span><span>7.75</span></li>
-        <li><span>Banana Matcha Latte</span><span>8.25</span></li>
-        <li><span>Insomnia Latte</span><span>8.20</span></li>
-        <li><span>Earl Grey Matcha</span><span>7.95</span></li>
-        <li><span>Strawberry Cloud Matcha</span><span>8.25</span></li>
-        <li><span>Matcha Phu Quoc Caramel</span><span>8.25</span></li>
+        <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-matcha-latte_3b56bfba-cb89-493b-9aad-135f387a0ed6" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Matcha Latte</span><span>7.75</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-banana-matcha-latte_0b809dbd-2dfc-4e98-9b0f-d7bf8cb2ff17" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Banana Matcha Latte</span><span>8.25</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-insomnia-latte_1d0ad105-7a59-461a-b5f9-0a5ddd3fdc8e" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Insomnia Latte</span><span>8.20</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-earl-grey-matcha_4966712a-9d73-4d89-9b90-17da9a3a7a6d" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Earl Grey Matcha</span><span>7.95</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-strawberry-cloud-matcha_954e0668-2b44-44b9-b674-d66faddf0443" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Strawberry Cloud Matcha</span><span>8.25</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-matcha-phu-quoc-caramel_4cd8d519-1fd2-487b-9a05-c05c0654d528" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Matcha Phu Quoc Caramel</span><span>8.25</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
       </ol>
     </div>
     <figure class="plate"><img src="assets/p-matcha.jpg" alt="A layered seasonal matcha with an orange sauce and cold foam" width="560" height="700" loading="lazy"></figure>
@@ -377,12 +380,12 @@ footer.site .concept{flex-basis:100%;padding-top:16px;border-top:1px solid var(-
     <div>
       <h2 class="wall-name display" id="milktea-h">Milk Tea</h2>
       <ol class="index num">
-        <li><span>Phu Quoc Caramel Milk Tea</span><span>8.00</span></li>
-        <li><span>Milo Hokkaido</span><span>8.25</span></li>
-        <li><span>Pandan Honeydew</span><span>7.50</span></li>
-        <li><span>Jasmine Milk Tea</span><span>7.50</span></li>
-        <li><span>Roasted Oolong Milk Tea</span><span>7.50</span></li>
-        <li><span>Black Milk Tea</span><span>7.50</span></li>
+        <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-phu-quoc-caramel-milk-tea_30234b1b-b477-43ed-8a0f-3086e4b6c49e" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Phu Quoc Caramel Milk Tea</span><span>8.00</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-milo-hokkaido_61c5a701-0424-4e94-8788-fd5b1e193061" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Milo Hokkaido</span><span>8.25</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-pandan-honeydew_74fe779b-dafa-4e51-9b58-e45baf6666c1" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Pandan Honeydew</span><span>7.50</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-jasmine-milk-tea_460890bf-611c-4fb6-a041-54a1deea6ac2" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Jasmine Milk Tea</span><span>7.50</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-roasted-oolong-milk-tea_3aa5123f-5207-4b64-92d8-07c0484b2556" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Roasted Oolong Milk Tea</span><span>7.50</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-black-milk-tea_b813539e-27e5-48b9-a773-8c63a3130c2b" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Black Milk Tea</span><span>7.50</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
       </ol>
     </div>
     <figure class="plate"><img src="assets/p-milk-tea.jpg" alt="A creamy iced milk tea in an Insomnibar cup" width="560" height="700" loading="lazy"></figure>
@@ -394,12 +397,12 @@ footer.site .concept{flex-basis:100%;padding-top:16px;border-top:1px solid var(-
     <div>
       <h2 class="wall-name display" id="refreshers-h">Refreshers</h2>
       <ol class="index num">
-        <li><span>Lychee Limeade</span><span>7.50</span></li>
-        <li><span>Mango Peach Tea</span><span>7.50</span></li>
-        <li><span>Salted Plum Soda</span><span>7.75</span></li>
-        <li><span>Peachy Mango</span><span>7.50</span></li>
-        <li><span>Jasmine Tea</span><span>6.00</span></li>
-        <li><span>Orange Juice</span><span>6.95</span></li>
+        <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-lychee-limeade_082451dd-63d5-4649-8ceb-b99ac5551517" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Lychee Limeade</span><span>7.50</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-mango-peach-tea_648d6d51-2c73-44e1-868d-1757e187d924" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Mango Peach Tea</span><span>7.50</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-salted-plum-soda_819bafb5-828d-4102-86b5-a8d258c9b77e" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Salted Plum Soda</span><span>7.75</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-peachy-mango_a4289512-bd52-418f-b916-d2591a671e82" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Peachy Mango</span><span>7.50</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-jasmine-tea_b2142a21-ec20-45a4-8614-e2087926d566" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Jasmine Tea</span><span>6.00</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-orange-juice_1432fb5d-15bd-495b-a0bd-d873bf646424" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Orange Juice</span><span>6.95</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
       </ol>
     </div>
     <figure class="plate"><img src="assets/p-refresher.jpg" alt="A bright orange fruit refresher over ice with a dried orange slice" width="560" height="700" loading="lazy"></figure>
@@ -415,23 +418,23 @@ footer.site .concept{flex-basis:100%;padding-top:16px;border-top:1px solid var(-
         <div class="list">
           <h3>Rolls &amp; bites</h3>
           <ul>
-            <li><span>Shrimp Egg Roll</span><span class="p">10.95</span></li>
-            <li><span>Egg Rolls</span><span class="p">9.95</span></li>
-            <li><span>Vegetarian Egg Roll</span><span class="p">8.95</span></li>
-            <li><span>Garlic Parmesan Wings</span><span class="p">12.95</span></li>
-            <li><span>Garlic Butter Fries</span><span class="p">7.45</span></li>
-            <li><span>Cheese Tots</span><span class="p">7.25</span></li>
+            <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-shrimp-egg-roll_cb667d65-7705-47c1-8116-412f4b7d5e2c" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Shrimp Egg Roll</span><span class="p">10.95</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+            <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-egg-rolls_cc718680-0ff6-435d-a8c6-749ea8d3ab54" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Egg Rolls</span><span class="p">9.95</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+            <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-vegetarian-egg-roll_e7efc08c-ce79-4ca8-84e1-d8d01613505e" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Vegetarian Egg Roll</span><span class="p">8.95</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+            <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-garlic-parmesan-wings_93e29ae0-87b3-41d4-ae89-39694ef5c158" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Garlic Parmesan Wings</span><span class="p">12.95</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+            <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-garlic-butter-fries_3bf39675-a530-492a-bdfa-3139c531ce65" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Garlic Butter Fries</span><span class="p">7.45</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+            <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-cheese-tots_cf6a821e-5e5a-45a7-91ed-992fa3df9671" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Cheese Tots</span><span class="p">7.25</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
           </ul>
         </div>
         <div class="list">
           <h3>Sandwiches &amp; sweets</h3>
           <ul>
-            <li><span>Japanese Egg Sando</span><span class="p">11.49</span></li>
-            <li><span>Signature BLT</span><span class="p">14.95</span></li>
-            <li><span>Avocado Toast</span><span class="p">13.95</span></li>
-            <li><span>Breakfast Bagel</span><span class="p">12.99</span></li>
-            <li><span>Honey Garlic Bagel</span><span class="p">7.45</span></li>
-            <li><span>Pressed Croissant</span><span class="p">7.95</span></li>
+            <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-japanese-egg-sando_78284b31-d47b-4677-b25b-3f8c9c8b5e0d" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Japanese Egg Sando</span><span class="p">11.49</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+            <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-signature-blt_2f9da868-24d2-445a-bbd9-30aeaac59d04" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Signature BLT</span><span class="p">14.95</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+            <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-avocado-toast_5a864123-10aa-48ba-84cb-93734585035f" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Avocado Toast</span><span class="p">13.95</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+            <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-breakfast-bagel_90091397-bb0f-43d5-8010-90938177d369" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Breakfast Bagel</span><span class="p">12.99</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+            <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-honey-garlic-bagel_ce8dc4b1-676d-4a66-8055-97dc7c75a3ec" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Honey Garlic Bagel</span><span class="p">7.45</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+            <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-pressed-croissant_556b998b-800e-4d70-8683-a91d0de6e525" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Pressed Croissant</span><span class="p">7.95</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
           </ul>
         </div>
       </div>
@@ -476,10 +479,10 @@ footer.site .concept{flex-basis:100%;padding-top:16px;border-top:1px solid var(-
       <h2 class="sec-title display" id="catering-h">Parties &amp; catering</h2>
       <div class="list num">
         <ul>
-          <li><span>Basic InsomniKit<small>Serves 8</small></span><span class="p">49.25</span></li>
-          <li><span>Deluxe InsomniKit<small>Serves 8</small></span><span class="p">55.25</span></li>
-          <li><span>1L bottles<small>About four cups</small></span><span class="p">from 19.95</span></li>
-          <li><span>Party trays<small>30 eggrolls or wings</small></span><span class="p">from 59.95</span></li>
+          <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-basic-insomnikit_63f8c2d5-3f56-4357-977c-ff515877f3df" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Basic InsomniKit<small>Serves 8</small></span><span class="p">49.25</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+          <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-deluxe-insomnikit_1d05c79e-c6a9-42fa-a342-7c4f686366da" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Deluxe InsomniKit<small>Serves 8</small></span><span class="p">55.25</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+          <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25/item-1l-bottles_7f39def7-f788-4dcd-a446-a37e7a188205" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>1L bottles<small>About four cups</small></span><span class="p">from 19.95</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+          <li><a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25" target="_blank" rel="noopener"><span class="nm"><span class="vh">Order </span>Party trays<small>30 eggrolls or wings</small></span><span class="p">from 59.95</span><svg class="go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
         </ul>
       </div>
       <div class="row"><a class="btn btn-solid" href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25" target="_blank" rel="noopener"><span>Order a kit</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
