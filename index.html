@@ -7,7 +7,8 @@
 <meta name="description" content="Vietnamese phin coffee, boba and food on Silver Creek Valley Rd, San Jose. Open late. Order ahead for pickup or delivery.">
 <meta name="theme-color" content="#000000">
 <meta name="robots" content="noindex, nofollow">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23000000'/%3E%3Cpath d='M20 50V26a12 12 0 0 1 24 0v24' fill='none' stroke='%23eef0f1' stroke-width='4.5'/%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="assets/favicon-64.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta property="og:title" content="Insomnibar · Coffee &amp; Tea Lounge">
 <meta property="og:description" content="Vietnamese phin coffee, boba and food. Open late in San Jose.">
 <meta property="og:type" content="website">
@@ -33,7 +34,7 @@
   --gutter:max(20px,env(safe-area-inset-left,0px));
   --gutter-r:max(20px,env(safe-area-inset-right,0px));
   --wrap:1280px;
-  --bar-h:116px;
+  --bar-h:124px;
   color-scheme:light;
 }
 *{box-sizing:border-box}
@@ -67,10 +68,9 @@ main:focus{outline:none}
 
 /* ---------- top bar ---------- */
 .topbar{position:sticky;top:0;z-index:50;background:var(--black);color:var(--on-black);padding-top:env(safe-area-inset-top,0px);border-bottom:1px solid var(--on-black-line)}
-.bar{display:flex;align-items:center;justify-content:space-between;gap:24px;height:68px}
-.wordmark{display:inline-flex;flex-direction:column;gap:3px;text-decoration:none;line-height:1}
-.wm-name{font:700 27px/1 var(--display);letter-spacing:.05em}
-.wm-sub{font:600 11px/1 var(--display);letter-spacing:.22em;text-transform:uppercase;color:var(--on-black-soft)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:24px;height:76px}
+.logo{display:block;line-height:0}
+.logo img{height:44px;width:auto}
 .nav{display:flex;gap:clamp(18px,2.4vw,34px);font:600 17px/1 var(--display);letter-spacing:.09em;text-transform:uppercase}
 .nav a{text-decoration:none;color:var(--on-black-soft);transition:color .25s var(--ease-out)}
 .nav a:hover{color:var(--on-black)}
@@ -92,15 +92,21 @@ main:focus{outline:none}
 .rail a[aria-current="true"],.rail a:hover{color:var(--on-black)}
 .marker{position:absolute;left:0;bottom:0;height:2px;width:100px;background:var(--on-black);transform-origin:0 50%;transform:translateX(var(--mx,0px)) scaleX(var(--ms,0));opacity:var(--mo,0);transition:transform .7s var(--ease-out),opacity .3s var(--ease-out);pointer-events:none}
 
+/* ---------- intro ---------- */
+.intro{padding-block:clamp(48px,7vw,104px) clamp(44px,6vw,88px)}
+.intro-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:0 48px;align-items:end;container-type:inline-size}
+.intro-logo{line-height:0}
+.intro-logo img{width:clamp(260px,44vw,620px);height:auto}
+.intro-side p{font:500 clamp(18px,1.5vw,21px)/1.45 var(--body);color:var(--on-black-soft);margin-bottom:24px;max-width:30ch}
+.late{grid-column:1/-1;margin-top:clamp(36px,4.5vw,64px);padding-top:clamp(28px,3vw,44px);border-top:1px solid var(--on-black-line);font-size:17.9cqi;white-space:nowrap;line-height:.8}
+
 /* ---------- drink walls ---------- */
 .wall{scroll-margin-top:var(--bar-h)}
-.wall + .wall .wall-in{border-top:1px solid var(--on-black-line)}
+.wall .wall-in{border-top:1px solid var(--on-black-line)}
 .wall-in{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,5vw,88px);align-items:center;padding-block:clamp(56px,7vw,104px)}
 .wall.flip .wall-in{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
 .wall.flip .plate{order:-1}
-.wall.first .wall-in{min-height:calc(100svh - var(--bar-h));padding-block:clamp(40px,5vw,72px)}
 .wall-in > div{container-type:inline-size}
-.lead{font:500 clamp(19px,1.6vw,23px)/1.4 var(--body);max-width:30ch;margin-bottom:clamp(28px,3vw,44px);color:var(--on-black-soft);text-wrap:balance}
 .wall-name{font-size:clamp(56px,20cqi,168px);text-wrap:balance}
 .index{margin-top:clamp(28px,3vw,40px);max-width:640px;border-top:1.5px solid var(--on-black);columns:2;column-gap:36px}
 .index li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:13px 0 12px;border-bottom:1px solid var(--on-black-line);break-inside:avoid;font:500 16.5px/1.3 var(--body)}
@@ -134,7 +140,8 @@ main:focus{outline:none}
 .reviews{background:var(--paper-2)}
 .rev-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px 32px;padding-bottom:24px;border-bottom:1.5px solid var(--black)}
 .rev-score{display:flex;flex-wrap:wrap;gap:.1em .5em;font-size:clamp(44px,5.4vw,80px)}
-.rev-score span{white-space:nowrap}
+.rev-score a{white-space:nowrap;text-decoration:none}
+.rev-score a:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.12em}
 .rev-nav{display:flex;gap:8px}
 .rev-nav button{width:48px;height:48px;display:inline-flex;align-items:center;justify-content:center;border:1.5px solid var(--black);border-radius:2px;background:transparent;color:var(--black);cursor:pointer;transition:background-color .25s var(--ease-out),color .25s var(--ease-out),opacity .25s var(--ease-out)}
 .rev-nav button:hover:not(:disabled){background:var(--black);color:var(--paper)}
@@ -142,9 +149,13 @@ main:focus{outline:none}
 .rev-nav svg{width:18px;height:18px}
 .track{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 2 * 48px) / 3);gap:48px;overflow-x:auto;scroll-snap-type:x mandatory;padding-block:36px 6px;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
 .track::-webkit-scrollbar{display:none}
-.track blockquote{scroll-snap-align:start;display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+.track .q{scroll-snap-align:start;display:flex;text-decoration:none;color:inherit}
+.track blockquote{display:flex;flex-direction:column;justify-content:space-between;gap:20px;width:100%}
 .track blockquote p{font:500 clamp(20px,1.7vw,24px)/1.4 var(--body);letter-spacing:-.01em;text-wrap:pretty}
-.track footer{font:500 14.5px/1.3 var(--body);color:var(--muted)}
+.track footer{display:inline-flex;align-items:center;gap:6px;font:500 14.5px/1.3 var(--body);color:var(--muted);transition:color .25s var(--ease-out)}
+.track .out{width:15px;height:15px;transition:transform .3s var(--ease-out)}
+.track .q:hover footer{color:var(--black);text-decoration:underline;text-underline-offset:.22em}
+.track .q:hover .out{transform:translate(2px,-2px)}
 
 /* ---------- catering ---------- */
 .cater-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,80px);align-items:start}
@@ -180,7 +191,7 @@ main:focus{outline:none}
 
 footer.site{background:var(--black);color:var(--on-black-soft);font-size:14px;padding-block:32px calc(32px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--on-black-line)}
 footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 32px}
-footer.site .wordmark{color:var(--on-black)}
+.foot-logo{height:40px;width:auto}
 footer.site ul{display:flex;flex-wrap:wrap;gap:22px;font:600 15px/1 var(--display);letter-spacing:.1em;text-transform:uppercase}
 footer.site a{text-decoration:none;transition:color .2s var(--ease-out)}
 footer.site a:hover{color:var(--on-black)}
@@ -196,16 +207,19 @@ footer.site .concept{flex-basis:100%;padding-top:16px;border-top:1px solid var(-
   .track{grid-auto-columns:calc((100% - 40px) / 2);gap:40px}
 }
 @media (max-width: 860px){
-  :root{--bar-h:104px}
-  .bar{height:60px}
+  :root{--bar-h:108px}
+  .bar{height:64px}
   .wall-in,.wall.flip .wall-in{grid-template-columns:1fr;gap:0}
   .wall-in > div{display:contents}
-  .wall .lead{order:1}
   .wall .wall-name{order:2;font-size:clamp(52px,16vw,96px)}
   .wall .index{order:3}
   .wall .row{order:4}
   .wall .plate,.wall.flip .plate{order:5;margin-top:28px;max-width:320px}
-  .wall.first .wall-in{min-height:0}
+  .intro-grid{grid-template-columns:1fr}
+  .intro-logo img{width:min(100%,460px)}
+  .late{order:2;font-size:clamp(64px,19vw,112px);white-space:normal;line-height:.86}
+  .late span{display:block}
+  .intro-side{order:3;margin-top:28px}
   .food-grid,.lounge-grid,.cater-grid,.visit-grid{grid-template-columns:1fr}
   .food-photo{position:relative;top:auto;max-width:520px;aspect-ratio:4/3}
   .lounge .ph{aspect-ratio:4/5;max-width:560px}
@@ -216,8 +230,8 @@ footer.site .concept{flex-basis:100%;padding-top:16px;border-top:1px solid var(-
 }
 @media (max-width: 560px){
   body{font-size:16px}
-  .wm-name{font-size:23px}
-  .wm-sub{font-size:11px;letter-spacing:.12em}
+  .logo img{height:36px}
+  .intro-side .btn{width:100%}
   .bar .btn{min-height:40px;padding:0 14px;font-size:15px}
   .index{columns:1;max-width:none}
   .food-lists{grid-template-columns:1fr}
@@ -239,7 +253,7 @@ footer.site .concept{flex-basis:100%;padding-top:16px;border-top:1px solid var(-
 
 <div class="topbar" id="topbar">
   <div class="wrap bar">
-    <a class="wordmark" href="#taro" aria-label="Insomnibar, coffee and tea lounge"><span class="wm-name">INSOMNIBAR</span><span class="wm-sub">Coffee &amp; Tea Lounge</span></a>
+    <a class="logo" href="#top"><img src="assets/logo-white.png" alt="Insomnibar Coffee &amp; Tea Lounge" width="706" height="191"></a>
     <nav class="nav" aria-label="Main">
       <a href="#taro">Drinks</a>
       <a href="#food">Food</a>
@@ -276,10 +290,20 @@ footer.site .concept{flex-basis:100%;padding-top:16px;border-top:1px solid var(-
 
 <main id="main" tabindex="-1">
 
-<section class="wall first dark" id="taro" aria-labelledby="taro-h">
+<section class="intro dark" id="top" aria-labelledby="intro-h">
+  <div class="wrap intro-grid">
+    <h1 class="intro-logo" id="intro-h"><img src="assets/logo-white.png" alt="Insomnibar Coffee &amp; Tea Lounge" width="706" height="191" fetchpriority="high"></h1>
+    <div class="intro-side">
+      <p>Vietnamese phin coffee, boba and food in San Jose.</p>
+      <a class="btn btn-solid" href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25" target="_blank" rel="noopener"><span>Order ahead</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <p class="late display"><span>Open</span> <span>till late</span></p>
+  </div>
+</section>
+
+<section class="wall dark" id="taro" aria-labelledby="taro-h">
   <div class="wrap wall-in">
     <div>
-      <h1 class="lead">Vietnamese phin coffee, boba and food. Open late in San Jose.</h1>
       <h2 class="wall-name display" id="taro-h">Taro<br>Series</h2>
       <ol class="index num">
         <li><span>Viet Taro</span><span>8.25</span></li>
@@ -428,21 +452,20 @@ footer.site .concept{flex-basis:100%;padding-top:16px;border-top:1px solid var(-
 <section class="sec reviews" aria-labelledby="reviews-h">
   <div class="wrap">
     <div class="rev-head">
-      <h2 class="display rev-score num" id="reviews-h"><span>4.6 on Google</span> <span>4.4 on Yelp</span></h2>
+      <h2 class="display rev-score num" id="reviews-h"><a href="https://www.google.com/maps?cid=8347724198293017072" target="_blank" rel="noopener">4.6 on Google</a> <a href="https://www.yelp.com/biz/insomnibar-san-jose" target="_blank" rel="noopener">4.4 on Yelp</a></h2>
       <div class="rev-nav">
         <button type="button" id="revPrev" aria-label="Previous reviews" aria-controls="track"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
         <button type="button" id="revNext" aria-label="Next reviews" aria-controls="track"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
       </div>
     </div>
     <div class="track" id="track" tabindex="0" role="region" aria-label="Guest reviews">
-      <blockquote><p>“Great vibe, super friendly, attentive staff, and an absolutely delicious menu.”</p><footer>Google review</footer></blockquote>
-      <blockquote><p>“Staff makes you feel like family. Drinks and food are comfort.”</p><footer>Instagram post</footer></blockquote>
-      <blockquote><p>“Banana matcha was terrific. Delicious banana flavor.”</p><footer>Google review</footer></blockquote>
-      <blockquote><p>“Felt welcomed the moment I came through the door.”</p><footer>Guest review</footer></blockquote>
-      <blockquote><p>“I went to Insomnibar and I was honestly surprised by how delicious everything was!”</p><footer>Instagram post</footer></blockquote>
-      <blockquote><p>“Coffee, boba, GOOD FOOD, and the cutest space to get some work done!”</p><footer>Instagram post</footer></blockquote>
-      <blockquote><p>“Amazing, the best coffee I’ve ever had.”</p><footer>Guest review</footer></blockquote>
-      <blockquote><p>“I am in love with this place!!!”</p><footer>Google review</footer></blockquote>
+      <a class="q" href="https://www.google.com/maps/reviews/data=!4m5!14m4!1m3!1m2!1s115503821794452382332!2s0x808e2f0f43709501:0x73d912ee223011f0" target="_blank" rel="noopener"><blockquote><p>“Great vibe, super friendly, attentive staff, and an absolutely delicious menu.”</p><footer>Google review <svg class="out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></footer></blockquote></a>
+      <a class="q" href="https://www.instagram.com/reel/DfyWXKuhLce/" target="_blank" rel="noopener"><blockquote><p>“Staff makes you feel like family. Drinks and food are comfort.”</p><footer>Instagram post <svg class="out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></footer></blockquote></a>
+      <a class="q" href="https://www.instagram.com/reel/Df3j5NSSQfg/" target="_blank" rel="noopener"><blockquote><p>“I went to Insomnibar and I was honestly surprised by how delicious everything was!”</p><footer>Instagram post <svg class="out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></footer></blockquote></a>
+      <a class="q" href="https://www.google.com/maps/reviews/data=!4m5!14m4!1m3!1m2!1s116944321111299185445!2s0x808e2f0f43709501:0x73d912ee223011f0" target="_blank" rel="noopener"><blockquote><p>“Tried this place last weekend for the banana Matcha latte so yummy good flavor!”</p><footer>Google review <svg class="out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></footer></blockquote></a>
+      <a class="q" href="https://www.instagram.com/reel/DgQqt8ThpF3/" target="_blank" rel="noopener"><blockquote><p>“Coffee, boba, GOOD FOOD, and the cutest space to get some work done!”</p><footer>Instagram post <svg class="out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></footer></blockquote></a>
+      <a class="q" href="https://www.instagram.com/reel/DPzz1S5D_KB/" target="_blank" rel="noopener"><blockquote><p>“We had an amazing experience at Insomnibar — great coffee, chill atmosphere, and warm hospitality…”</p><footer>Instagram post <svg class="out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></footer></blockquote></a>
+      <a class="q" href="https://www.instagram.com/reel/DY5L3AjvJA1/" target="_blank" rel="noopener"><blockquote><p>“the cutest boba + matcha hang out spot”</p><footer>Instagram post <svg class="out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></footer></blockquote></a>
     </div>
   </div>
 </section>
@@ -505,7 +528,7 @@ footer.site .concept{flex-basis:100%;padding-top:16px;border-top:1px solid var(-
 
 <footer class="site">
   <div class="wrap">
-    <span class="wordmark"><span class="wm-name">INSOMNIBAR</span><span class="wm-sub">Coffee &amp; Tea Lounge</span></span>
+    <img class="foot-logo" src="assets/logo-white.png" alt="Insomnibar Coffee &amp; Tea Lounge" width="706" height="191" loading="lazy">
     <ul>
       <li><a href="#taro">Drinks</a></li>
       <li><a href="#food">Food</a></li>
@@ -559,7 +582,7 @@ footer.site .concept{flex-basis:100%;padding-top:16px;border-top:1px solid var(-
   const track = document.getElementById('track');
   const prev = document.getElementById('revPrev'), next = document.getElementById('revNext');
   function step() {
-    const q = track.querySelector('blockquote');
+    const q = track.querySelector('.q');
     return q ? q.getBoundingClientRect().width + parseFloat(getComputedStyle(track).columnGap || 0) : 320;
   }
   function ends() {
