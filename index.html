@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Insomnibar · Coffee &amp; Tea Lounge in San Jose</title>
-<meta name="description" content="Vietnamese phin coffee, boba and food on Silver Creek Valley Rd, San Jose. Open late. Order ahead for pickup or delivery.">
+<meta name="description" content="Vietnamese phin coffee, boba and food on Silver Creek Valley Rd, San Jose. Open 7 AM to 10 PM Monday to Thursday and until 12 AM Friday to Sunday. Order ahead for pickup or delivery.">
 <meta name="theme-color" content="#000000">
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" type="image/png" href="assets/favicon-64.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta property="og:title" content="Insomnibar · Coffee &amp; Tea Lounge">
-<meta property="og:description" content="Vietnamese phin coffee, boba and food. Open late in San Jose.">
+<meta property="og:description" content="Vietnamese phin coffee, boba and food in San Jose. Open till 10 PM Mon–Thu, 12 AM Fri–Sun.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://insomnibar.vercel.app/">
 <meta property="og:image" content="https://insomnibar.vercel.app/assets/og.jpg">
@@ -98,7 +98,7 @@ main:focus{outline:none}
 .intro-logo{line-height:0}
 .intro-logo img{width:clamp(260px,44vw,620px);height:auto}
 .intro-side p{font:500 clamp(18px,1.5vw,21px)/1.45 var(--body);color:var(--on-black-soft);margin-bottom:24px;max-width:30ch}
-.late{grid-column:1/-1;margin-top:clamp(36px,4.5vw,64px);padding-top:clamp(28px,3vw,44px);border-top:1px solid var(--on-black-line);font-size:17.9cqi;white-space:nowrap;line-height:.8}
+.late{grid-column:1/-1;margin-top:clamp(36px,4.5vw,64px);padding-top:clamp(28px,3vw,44px);border-top:1px solid var(--on-black-line);font-size:17.4cqi;white-space:nowrap;line-height:.8}
 
 /* ---------- drink walls ---------- */
 .wall{scroll-margin-top:var(--bar-h)}
@@ -218,7 +218,7 @@ footer.site .concept{flex-basis:100%;padding-top:16px;border-top:1px solid var(-
   .intro-grid{grid-template-columns:1fr}
   .intro-logo img{width:min(100%,460px)}
   .late{order:2;font-size:clamp(64px,19vw,112px);white-space:normal;line-height:.86}
-  .late span{display:block}
+  .late > span{display:block}
   .intro-side{order:3;margin-top:28px}
   .food-grid,.lounge-grid,.cater-grid,.visit-grid{grid-template-columns:1fr}
   .food-photo{position:relative;top:auto;max-width:520px;aspect-ratio:4/3}
@@ -297,7 +297,7 @@ footer.site .concept{flex-basis:100%;padding-top:16px;border-top:1px solid var(-
       <p>Vietnamese phin coffee, boba and food in San Jose.</p>
       <a class="btn btn-solid" href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25" target="_blank" rel="noopener"><span>Order ahead</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
-    <p class="late display"><span>Open</span> <span>till late</span></p>
+    <p class="late display"><span>Open</span> <span>till <span id="closeTime">10 PM</span></span></p>
   </div>
 </section>
 
@@ -513,7 +513,7 @@ footer.site .concept{flex-basis:100%;padding-top:16px;border-top:1px solid var(-
       <h2 class="sec-title display" id="visit-h">Come by tonight</h2>
       <p class="addr">
         <span>5978 Silver Creek Valley Rd #25, San Jose</span>
-        <span class="soft">Open late · <a href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25" target="_blank" rel="noopener">Today’s hours</a></span>
+        <span class="soft">Mon–Thu 7 AM–10 PM · Fri–Sun 7 AM–12 AM</span>
         <span class="soft"><a href="tel:+14084402284">(408) 440-2284</a></span>
       </p>
       <div class="row">
@@ -608,6 +608,12 @@ footer.site .concept{flex-basis:100%;padding-top:16px;border-top:1px solid var(-
   document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
 
   document.fonts && document.fonts.ready.then(() => { setBarHeight(); place(active); ends(); });
+  // today's closing time, in San Jose time: Mon-Thu 10 PM, Fri-Sun 12 AM
+  try {
+    const day = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Los_Angeles', weekday: 'short' }).format(new Date());
+    document.getElementById('closeTime').textContent = ['Fri', 'Sat', 'Sun'].includes(day) ? '12 AM' : '10 PM';
+  } catch (e) {}
+
   setBarHeight(); check(); ends();
 })();
 </script>
