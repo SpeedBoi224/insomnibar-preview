@@ -98,7 +98,8 @@ main:focus{outline:none}
 .intro-logo{line-height:0}
 .intro-logo img{width:clamp(260px,44vw,620px);height:auto}
 .intro-side p{font:500 clamp(18px,1.5vw,21px)/1.45 var(--body);color:var(--on-black-soft);margin-bottom:24px;max-width:30ch}
-.late{grid-column:1/-1;margin-top:clamp(36px,4.5vw,64px);padding-top:clamp(28px,3vw,44px);border-top:1px solid var(--on-black-line);font-size:17.4cqi;white-space:nowrap;line-height:.8}
+.late{grid-column:1/-1;margin-top:clamp(36px,4.5vw,64px);padding-top:clamp(28px,3vw,44px);border-top:1px solid var(--on-black-line);font-size:11cqi;white-space:nowrap;line-height:.9}
+.late > span{display:block}
 
 /* ---------- drink walls ---------- */
 .wall{scroll-margin-top:var(--bar-h)}
@@ -217,8 +218,7 @@ footer.site .concept{flex-basis:100%;padding-top:16px;border-top:1px solid var(-
   .wall .plate,.wall.flip .plate{order:5;margin-top:28px;max-width:320px}
   .intro-grid{grid-template-columns:1fr}
   .intro-logo img{width:min(100%,460px)}
-  .late{order:2;font-size:clamp(64px,19vw,112px);white-space:normal;line-height:.86}
-  .late > span{display:block}
+  .late{order:2;font-size:14cqi}
   .intro-side{order:3;margin-top:28px}
   .food-grid,.lounge-grid,.cater-grid,.visit-grid{grid-template-columns:1fr}
   .food-photo{position:relative;top:auto;max-width:520px;aspect-ratio:4/3}
@@ -297,7 +297,7 @@ footer.site .concept{flex-basis:100%;padding-top:16px;border-top:1px solid var(-
       <p>Vietnamese phin coffee, boba and food in San Jose.</p>
       <a class="btn btn-solid" href="https://order.toasttab.com/online/insomnibar-5978-silver-creek-valley-road-25" target="_blank" rel="noopener"><span>Order ahead</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
-    <p class="late display"><span>Open</span> <span>till <span id="closeTime">10 PM</span></span></p>
+    <p class="late display"><span>Open till 10 PM</span> <span>Fri–Sun till 12 AM</span></p>
   </div>
 </section>
 
@@ -608,12 +608,6 @@ footer.site .concept{flex-basis:100%;padding-top:16px;border-top:1px solid var(-
   document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
 
   document.fonts && document.fonts.ready.then(() => { setBarHeight(); place(active); ends(); });
-  // today's closing time, in San Jose time: Mon-Thu 10 PM, Fri-Sun 12 AM
-  try {
-    const day = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Los_Angeles', weekday: 'short' }).format(new Date());
-    document.getElementById('closeTime').textContent = ['Fri', 'Sat', 'Sun'].includes(day) ? '12 AM' : '10 PM';
-  } catch (e) {}
-
   setBarHeight(); check(); ends();
 })();
 </script>
